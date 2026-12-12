@@ -1,5 +1,6 @@
 /api/health
 
+https://weather-api-ngre.onrender.com/
 
 # ==========================================
 # 1. UKRAINIAN CITIES
