@@ -1,0 +1,6 @@
+pip install django
+django-admin startproject config .
+pip freeze > requirements.txt
+python manage.py startapp core /core
+python manage.py runserver
+pip install requests
