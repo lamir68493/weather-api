@@ -25,7 +25,9 @@ SECRET_KEY = 'django-insecure-ot!*e=%n@-vhokk=iz3-3k7e8!7(x9%9lg!+8jwk&76vev!6ow
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'weather-api-ngre.onrender.com'
+]
 
 
 # Application definition
